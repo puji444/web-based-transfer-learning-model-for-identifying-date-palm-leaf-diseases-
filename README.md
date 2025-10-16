@@ -1,0 +1,1 @@
+# web-based-transfer-learning-model-for-identifying-date-palm-leaf-diseases-
